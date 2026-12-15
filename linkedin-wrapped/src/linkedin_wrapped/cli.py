@@ -104,6 +104,9 @@ def cmd_build(args: argparse.Namespace) -> int:
     metrics_path = write_metrics(metrics, out / "metrics.json")
     _ok(f"Wrote {metrics_path}")
 
+    caption_path = _write_caption(metrics, config, out)
+    _ok(f"Wrote {caption_path} (the post text, with hashtags)")
+
     if args.metrics_only:
         return 0
 
@@ -121,6 +124,32 @@ def cmd_build(args: argparse.Namespace) -> int:
     for warning in result.warnings:
         _warn(warning)
     print(_paint(f"  done in {time.perf_counter() - started:.1f}s", DIM))
+    return 0
+
+
+def _write_caption(metrics: dict[str, Any], config: dict[str, Any], out: Path) -> Path:
+    from .caption import build_caption
+
+    out.mkdir(parents=True, exist_ok=True)
+    destination = out / "linkedin-post.txt"
+    destination.write_text(build_caption(metrics, config), encoding="utf-8")
+    return destination
+
+
+def cmd_caption(args: argparse.Namespace) -> int:
+    """Print the LinkedIn post text that goes with the carousel."""
+    from .caption import build_caption
+
+    _export, metrics, config = _load(args)
+    text = build_caption(metrics, config)
+    if args.out:
+        destination = Path(args.out)
+        if destination.suffix != ".txt":
+            destination = destination / "linkedin-post.txt"
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        destination.write_text(text, encoding="utf-8")
+        _ok(f"Wrote {destination}")
+    print(text)
     return 0
 
 
@@ -230,6 +259,13 @@ def build_parser() -> argparse.ArgumentParser:
     enrich.add_argument("--max-posts", type=int, default=50, help="Upper bound on posts fetched.")
     enrich.add_argument("--dry-run", action="store_true", help="Show what would be fetched.")
     enrich.set_defaults(func=cmd_enrich)
+
+    caption = subparsers.add_parser(
+        "caption", help="Print the LinkedIn post text (numbers + hashtags) for the carousel."
+    )
+    _common(caption)
+    caption.add_argument("--out", default=None, help="Also write it to this folder or .txt path.")
+    caption.set_defaults(func=cmd_caption)
 
     doctor = subparsers.add_parser("doctor", help="Check templates, fonts, export and Chromium.")
     doctor.add_argument("--input", default="private", help="Where to look for the export.")

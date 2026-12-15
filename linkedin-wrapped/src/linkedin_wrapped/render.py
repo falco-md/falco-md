@@ -347,7 +347,6 @@ def render_cards(
         "author": author,
         "footer": config.get("footer") or author,
         "repo_url": config.get("repo_url") or "github.com/falco-md/linkedin-wrapped",
-        "author_linkedin": config.get("author_linkedin") or "in/wilson-f-007774",
         "avatar_src": avatar_src,
         "metrics": metrics,
         "period": metrics["period"],

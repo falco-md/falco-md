@@ -87,7 +87,6 @@ _STRINGS: dict[str, dict[str, str]] = {
         "cta_two": "2 · Or screenshot this slide",
         "cta_skill": "Show the screenshot to Claude, ask it to download the <b>linkedin-wrapped</b> skill from that repo, then say: “Make my LinkedIn Wrapped.”",
         "cta_credit": "Template created by Wilson Falco, M.D.",
-        "cta_follow": "Follow on LinkedIn",
         # comparisons
         "cmp_below": "below my yearly average",
         "cmp_on_par": "right on my yearly average",
@@ -144,7 +143,6 @@ _STRINGS: dict[str, dict[str, str]] = {
         "cta_two": "2 · Ou tire um print deste slide",
         "cta_skill": "Mostre o print ao Claude, peça para baixar a skill <b>linkedin-wrapped</b> desse repositório e diga: “Make my LinkedIn Wrapped.”",
         "cta_credit": "Template created by Wilson Falco, M.D.",
-        "cta_follow": "Siga no LinkedIn",
         "cmp_below": "abaixo da minha média do ano",
         "cmp_on_par": "em linha com a minha média do ano",
         "cmp_above": "bem acima da minha média do ano",

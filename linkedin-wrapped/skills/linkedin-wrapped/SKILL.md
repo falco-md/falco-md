@@ -70,8 +70,9 @@ Do not ask about anything else. Everything else has a sane default.
 python scripts/build.py --input <path-to-xlsx> --out out/ --lang en
 ```
 
-This writes `out/cards/01.png … 10.png`, `out/linkedin-wrapped.pdf` and
-`out/metrics.json`, and prints a warning for any text it could not fit.
+This writes `out/cards/01.png … 10.png`, `out/linkedin-wrapped.pdf`,
+`out/metrics.json` and `out/linkedin-post.txt`, and prints a warning for any
+text it could not fit.
 
 ## 5. Look at the cards before handing them over
 
@@ -88,9 +89,32 @@ confirms all ten PNGs are exactly 1080×1350. Fix what you find — usually a
 shorter title in `config.yaml`, or a card switched off — then re-render. Do not
 hand over cards you have not looked at.
 
-## 6. Deliver
+## 6. Hand over the post text too
 
-Give the user `out/linkedin-wrapped.pdf` **and** the ten PNGs, and tell them:
+`build` already wrote `out/linkedin-post.txt`. To regenerate or preview it:
+
+```bash
+python scripts/caption.py --input <path-to-xlsx> --lang en
+```
+
+It carries the same figures as the cards (because it is built from the same
+`metrics.json`), a line crediting the tool, and hashtags: topical SEO tags plus
+the two that identify this template, `#LinkedinRewind<year>Y` and
+`#LinkedinRewindTemplateU`. Show it to the user and offer to adjust the tone —
+but if they want to change a *number*, fix the data, not the text.
+
+Swap the topical tags or drop the template ones in `config.yaml`:
+
+```yaml
+caption:
+  hashtags: [LinkedInWrapped, YearInReview, PersonalBranding]
+  include_template_hashtags: true
+```
+
+## 7. Deliver
+
+Give the user `out/linkedin-wrapped.pdf`, the ten PNGs **and**
+`out/linkedin-post.txt`, and tell them:
 
 > Post the PDF as a *document* on LinkedIn (not as images) — that is what makes
 > it a swipeable carousel. The PNGs are there if you want to post them

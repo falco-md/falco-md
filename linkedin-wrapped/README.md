@@ -3,7 +3,16 @@
 # LinkedIn Wrapped
 
 **Your LinkedIn analytics export → a 10-card, Spotify-Wrapped-style carousel.**
-Ten 1080×1350 PNGs and one PDF, ready to post as a LinkedIn document.
+Ten 1080×1350 PNGs, a PDF ready to post as a LinkedIn document, and the post
+text to go with it.
+
+*LinkedIn Wrapped · LinkedIn Rewind · LinkedIn year in review · LinkedIn
+analytics export to carousel · open-source Python + Claude Skill*
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-C6F432?style=flat-square&labelColor=0E0E12)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-5B2BFF?style=flat-square&labelColor=0E0E12)](pyproject.toml)
+[![Claude Skill](https://img.shields.io/badge/Claude-Skill%20included-FF5A36?style=flat-square&labelColor=0E0E12)](skills/linkedin-wrapped/SKILL.md)
+[![Created with Claude Code](https://img.shields.io/badge/Created%20with-Claude%20Code-FF8AD8?style=flat-square&labelColor=0E0E12)](https://claude.com/claude-code)
 
 [English](#english) · [Português](#português)
 
@@ -81,7 +90,29 @@ linkedin-wrapped doctor
 out/
 ├── cards/01.png … 10.png     1080×1350, one per card
 ├── linkedin-wrapped.pdf      10 pages — this is the carousel
+├── linkedin-post.txt         the caption, with hashtags
 └── metrics.json              every number, so you can check the cards
+```
+
+### The post text
+
+A carousel still needs a caption. `build` writes one into
+`out/linkedin-post.txt`, drawn from the same `metrics.json` as the cards, so
+the post and the slides can never contradict each other:
+
+```bash
+linkedin-wrapped caption --input private/
+```
+
+It ends with searchable hashtags plus two that identify this template and link
+every carousel built with it: **`#LinkedinRewind2026Y`** (the year's edition)
+and **`#LinkedinRewindTemplateU`** (the template, across all years). Change the
+topical tags, or drop the template ones, in `config.yaml`:
+
+```yaml
+caption:
+  hashtags: [LinkedInWrapped, YearInReview, PersonalBranding]
+  include_template_hashtags: true
 ```
 
 ### Using it with Claude
@@ -262,7 +293,29 @@ linkedin-wrapped doctor
 out/
 ├── cards/01.png … 10.png     1080×1350, um por card
 ├── linkedin-wrapped.pdf      10 páginas — este é o carrossel
+├── linkedin-post.txt         a legenda do post, com hashtags
 └── metrics.json              todos os números, para você conferir os cards
+```
+
+### O texto do post
+
+Um carrossel também precisa de legenda. O `build` grava uma em
+`out/linkedin-post.txt`, tirada do mesmo `metrics.json` dos cards — então post
+e slides nunca se contradizem:
+
+```bash
+linkedin-wrapped caption --input private/ --lang pt
+```
+
+A legenda termina com hashtags de busca mais duas que identificam este template
+e conectam todos os carrosséis feitos com ele: **`#LinkedinRewind2026Y`** (a
+edição do ano) e **`#LinkedinRewindTemplateU`** (o template, em qualquer ano).
+Troque as hashtags temáticas, ou remova as do template, no `config.yaml`:
+
+```yaml
+caption:
+  hashtags: [RetrospectivaLinkedIn, MarcaPessoal, AnaliseDeDados]
+  include_template_hashtags: true
 ```
 
 ### Usando com o Claude
@@ -385,8 +438,35 @@ Physician-scientist · trauma, burns and public health epidemiology
 
 **[Follow on LinkedIn →](https://www.linkedin.com/in/wilson-f-007774)**
 
+Created with [Claude Code](https://claude.com/claude-code).
+
 MIT licensed. Fonts: [Archivo](https://fonts.google.com/specimen/Archivo) and
 [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono), both under
 the SIL Open Font License.
 
 </div>
+
+---
+
+<details>
+<summary><strong>Keywords / Palavras-chave</strong></summary>
+
+LinkedIn Wrapped · LinkedIn Rewind · LinkedIn Rewind template · LinkedIn year
+in review · LinkedIn yearly recap · LinkedIn retrospective · LinkedIn analytics
+export · AggregateAnalytics xlsx parser · LinkedIn carousel generator · LinkedIn
+document carousel · LinkedIn PDF carousel · 1080x1350 carousel · Spotify
+Wrapped for LinkedIn · personal branding · creator analytics · content
+strategy · engagement rate · impressions · follower growth · data
+visualization · data storytelling · infographic generator · Python · Jinja2 ·
+Playwright · openpyxl · Pillow · headless Chromium · Claude Skill · Claude Code
+· Anthropic Claude · open source · MIT.
+
+Retrospectiva do LinkedIn · LinkedIn Rewind em português · relatório anual do
+LinkedIn · exportar analytics do LinkedIn · gerar carrossel do LinkedIn ·
+carrossel em PDF · marca pessoal · estratégia de conteúdo · taxa de engajamento
+· impressões · crescimento de seguidores · visualização de dados ·
+infográfico · código aberto · skill do Claude.
+
+Hashtags: `#LinkedinRewind2026Y` `#LinkedinRewindTemplateU`
+
+</details>

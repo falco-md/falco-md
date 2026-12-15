@@ -23,9 +23,4 @@
     </div>
 {% endblock %}
 
-{% block footer %}
-    <div style="display:flex;flex-direction:column;gap:8px">
-      <span style="white-space:nowrap">{{ t.s('cta_credit') }}</span>
-      <span class="accent" style="font-weight:700;white-space:nowrap">{{ t.s('cta_follow') }} &middot; {{ author_linkedin }}</span>
-    </div>
-{% endblock %}
+{% block footer %}{{ t.s('cta_credit') }}{% endblock %}

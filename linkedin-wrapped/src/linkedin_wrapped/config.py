@@ -27,9 +27,8 @@ DEFAULTS: dict[str, Any] = {
     "post_topics": {},
     "post_images": {},
     "topics": {},
+    "caption": {},
     "enrichment_file": "private/enrichment.json",
-    # Credit shown on card 10. Left as the template author's by default.
-    "author_linkedin": "in/wilson-f-007774",
 }
 
 #: Card ids in carousel order. Any of them can be switched off in config.yaml.

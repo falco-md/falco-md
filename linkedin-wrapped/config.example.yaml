@@ -91,3 +91,17 @@ topics:
     publichealth: "Public Health"
     burncare: "Burn Care"
     ppcr: "Clinical Trials"
+
+# ---------------------------------------------------------------------------
+# The LinkedIn post text generated alongside the carousel (out/linkedin-post.txt).
+# O texto do post gerado junto com o carrossel (out/linkedin-post.txt).
+# ---------------------------------------------------------------------------
+caption:
+  # Replace the topical hashtags entirely. Omit to keep the defaults.
+  # Substitui as hashtags temáticas. Omita para manter as padrão.
+  # hashtags: [LinkedInWrapped, YearInReview, PersonalBranding]
+
+  # The two tags that identify this template: #LinkedinRewind<year>Y and
+  # #LinkedinRewindTemplateU. Set to false to leave them out.
+  # As duas tags que identificam este template. Use false para removê-las.
+  include_template_hashtags: true
