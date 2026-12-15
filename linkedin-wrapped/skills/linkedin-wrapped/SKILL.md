@@ -17,7 +17,7 @@ for "formatting help" — unless the user explicitly asks you to.
 The scripts in `scripts/` work whether or not the package is installed. If
 `linkedin-wrapped` is on PATH, use it directly; otherwise run the scripts with
 `python`. If neither works, the repo is missing — tell the user to clone
-`github.com/falco-md/linkedin-wrapped` and run `pip install -e .`.
+`github.com/falco-md/Linkedin-Wrapped-Rewind-SkillClaude` and run `pip install -e .`.
 
 ## 1. Locate the export and show a summary
 

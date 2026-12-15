@@ -20,7 +20,7 @@ DEFAULTS: dict[str, Any] = {
     "author_name": "",
     "footer": "",
     "lang": "en",
-    "repo_url": "github.com/falco-md/linkedin-wrapped",
+    "repo_url": "github.com/falco-md/Linkedin-Wrapped-Rewind-SkillClaude",
     "profile_photo": None,
     "cards": {},
     "post_titles": {},

@@ -89,7 +89,7 @@ def build_caption(
     best = metrics.get("best_month")
     viewed = (metrics.get("highlights") or {}).get("most_viewed")
     topics = metrics.get("topics") or []
-    repo = config.get("repo_url") or "github.com/falco-md/linkedin-wrapped"
+    repo = config.get("repo_url") or "github.com/falco-md/Linkedin-Wrapped-Rewind-SkillClaude"
 
     stats = [
         f"{t.num(totals['impressions'])} "

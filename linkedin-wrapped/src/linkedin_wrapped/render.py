@@ -346,7 +346,7 @@ def render_cards(
         "lang": t.lang,
         "author": author,
         "footer": config.get("footer") or author,
-        "repo_url": config.get("repo_url") or "github.com/falco-md/linkedin-wrapped",
+        "repo_url": config.get("repo_url") or "github.com/falco-md/Linkedin-Wrapped-Rewind-SkillClaude",
         "avatar_src": avatar_src,
         "metrics": metrics,
         "period": metrics["period"],

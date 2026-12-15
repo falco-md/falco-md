@@ -55,7 +55,7 @@ with the range set to the last 365 days. You get
 **2 · Install.**
 
 ```bash
-git clone https://github.com/falco-md/linkedin-wrapped.git
+git clone https://github.com/falco-md/Linkedin-Wrapped-Rewind-SkillClaude.git
 ```
 
 ```bash
@@ -258,7 +258,7 @@ com o período nos últimos 365 dias. Você recebe
 **2 · Instale.**
 
 ```bash
-git clone https://github.com/falco-md/linkedin-wrapped.git
+git clone https://github.com/falco-md/Linkedin-Wrapped-Rewind-SkillClaude.git
 ```
 
 ```bash

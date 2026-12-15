@@ -33,8 +33,8 @@ dev = ["pytest>=7.4", "ruff>=0.4"]
 linkedin-wrapped = "linkedin_wrapped.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/falco-md/linkedin-wrapped"
-Issues = "https://github.com/falco-md/linkedin-wrapped/issues"
+Homepage = "https://github.com/falco-md/Linkedin-Wrapped-Rewind-SkillClaude"
+Issues = "https://github.com/falco-md/Linkedin-Wrapped-Rewind-SkillClaude/issues"
 
 [tool.setuptools]
 package-dir = { "" = "src" }

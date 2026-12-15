@@ -33,6 +33,6 @@ def ensure_importable() -> None:
 
     sys.exit(
         "Could not find the linkedin_wrapped package.\n"
-        "Clone github.com/falco-md/linkedin-wrapped and run `pip install -e .`,\n"
+        "Clone github.com/falco-md/Linkedin-Wrapped-Rewind-SkillClaude and run `pip install -e .`,\n"
         "or set LINKEDIN_WRAPPED_HOME to the repo folder."
     )
