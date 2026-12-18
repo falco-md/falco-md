@@ -1,0 +1,252 @@
+﻿prova,n_questao,dominio,incluir,caso_limite,cego,justificativa
+AMP_2025,8,queimaduras,sim,nao,sim,"Objeto central: epidemiologia e manejo inicial de queimadura pediatrica (escaldadura, SCQ, reposicao volemica, resfriamento)."
+AMP_2025,23,-,nao,nao,sim,"Hemorragia pos-parto por atonia. ""Cicatriz umbilical"" e referencia anatomica."
+AMP_2025,72,-,nao,nao,sim,"Endocardite infecciosa. ""Deiscencia"" refere-se a protese valvar."
+AMP_2025,84,plastica,sim,nao,sim,Objeto central: prevencao de queloide/cicatriz hipertrofica em cicatriz cirurgica. Termo do protocolo.
+AMP_2025,88,-,nao,nao,sim,"Dor abdominal. ""Contratura"" e defesa de parede ao exame fisico."
+AMP_2025,89,queimaduras,sim,nao,sim,"Objeto central: manejo de queimadura de espessura parcial/total, via aerea, reposicao e queimadura circunferencial."
+AMP_2026,7,-,nao,nao,sim,"Esclerose tuberosa. ""Nevo hipocromico"" aparece so como distrator."
+AMP_2026,11,queimaduras,sim,nao,sim,"Objeto central: conduta em queimadura de 44% SCQ com lesao inalatoria, Lund-Browder e Parkland."
+AMP_2026,24,-,nao,nao,sim,Toxoplasmose gestacional. Sulfadiazina e apenas o farmaco citado.
+AMP_2026,28,-,nao,nao,sim,"Hemorragia pos-parto. ""Cicatriz umbilical"" e referencia anatomica."
+AMP_2026,36,-,nao,sim,sim,Competencia avaliada e manejo oncologico do cancer de mama triplo-negativo. Reconstrucao mamaria aparece so como distrator (alternativa C). Limitrofe porque reconstrucao mamaria esta na definicao do dominio.
+AMP_2026,38,-,nao,nao,sim,Cancer de colo uterino. Linfonodo sentinela aparece como distrator.
+AMP_2026,41,plastica,sim,sim,sim,"Diagnostico de tenossinovite de De Quervain: patologia de mao. Competencia e do dominio ""cirurgia da mao"", nao cenario incidental. Limitrofe por ser questao diagnostica e nao cirurgica."
+AMP_2026,51,-,nao,sim,sim,"Cancer de pele nao melanoma cobrado como epidemiologia, histogenese e formas clinicas. Nenhum componente de reconstrucao tegumentar. Limitrofe pela proximidade tematica."
+AMP_2026,65,-,nao,sim,sim,"Tecnica de biopsia de lesao pigmentada suspeita de melanoma. Competencia e diagnostica/oncologica, nao reconstrutiva. ""Cicatriz inestetica"" so no distrator A."
+AMP_2026,73,queimaduras,sim,nao,sim,Objeto central: formula de Parkland.
+AMRIGS_2024,26,-,nao,sim,sim,Fatores de risco de infeccao em mordedura animal. Competencia e infectologica; sem componente reconstrutivo. Limitrofe porque mordedura de mao/face e tema de plastica.
+AMRIGS_2024,35,-,nao,sim,sim,"Rejeicao de tela em hernia complexa. Parede abdominal musculoaponeurotica, nao reconstrucao tegumentar. Limitrofe por sobreposicao com reconstrucao de parede."
+AMRIGS_2025,35,queimaduras,sim,sim,sim,"Ingestao de soda caustica: lesao quimica, que a definicao operacional de queimaduras cobre sem restringir ao tegumento. Limitrofe por ser lesao esofagica, manejada por endoscopia/cirurgia do aparelho digestivo."
+AMRIGS_2025,51,-,nao,nao,sim,"Falso positivo do termo: ""Le Fort"" aqui e a colpocleise, nao fratura de face."
+AMRIGS_2025,52,-,nao,nao,sim,"Febre puerperal/endometrite. ""Cicatriz umbilical"" e referencia anatomica."
+AMRIGS_2026,23,-,nao,nao,sim,"Hiperplasia nodular focal hepatica. ""Cicatriz fibrosa central"" e achado de imagem."
+AMRIGS_2026,30,-,nao,nao,sim,"Cancer de esofago. ""Espinocelular"" e o tipo histologico."
+AMRIGS_2026,33,-,nao,nao,sim,"Trauma abdominal e damage control. ""Avulsao do mesossigmoide"" e achado cirurgico."
+AMRIGS_2026,91,-,nao,sim,sim,"Competencia avaliada e etica medica (promessa de resultado). A abdominoplastia e cenario incidental, exatamente o criterio 1.2 de exclusao."
+CEPSUFPA_2025,30,queimaduras,sim,nao,sim,Objeto central: calculo de superficie corporal queimada.
+CEPSUFPA_2025,37,-,nao,nao,sim,"Lesoes hepaticas benignas. ""Cicatriz central"" e achado de imagem."
+CEPSUFPA_2025,38,-,nao,nao,sim,Principios de cirurgia oncologica. Biopsia e linfonodo sentinela em contexto oncologico geral.
+CEPSUFPA_2026,28,-,nao,nao,sim,"Adenocarcinoma gastrico. ""Reconstrucao em Y de Roux"" e transito digestivo."
+CEPSUFPA_2026,37,-,nao,nao,sim,"DRGE refrataria. ""Reconstrucao"" refere-se a tubo gastrico."
+CEPSUFPA_2026,38,-,nao,nao,sim,"Ileo pos-operatorio. ""Brida"" aparece como distrator."
+CEPSUFPA_2026,39,-,nao,nao,sim,"Tumor de cabeca de pancreas. ""Reconstrucao vascular"" e venosa."
+CEPSUFPA_2026,40,-,nao,nao,sim,"Principios de cirurgia oncologica. ""Linfedema"" aparece como distrator."
+CEPSUFPA_2026,41,-,nao,nao,sim,"Sepse neonatal. ""Instabilidade termica"" e sinal clinico."
+CEPSUFPA_2026,72,-,nao,nao,sim,Toxoplasmose gestacional. Sulfadiazina e apenas o farmaco citado.
+CERMAN_2025,9,-,nao,nao,sim,"Endocardite infecciosa, criterios de Duke. ""Deiscencia"" de protese valvar."
+CERMAN_2025,33,queimaduras,sim,nao,sim,"Objeto central: atendimento inicial de queimadura por escaldamento em crianca, com criterio de internacao e reposicao volemica."
+CERMAN_2025,37,-,nao,nao,sim,"Derrame pleural. ""Silicone"" refere-se ao material do dreno."
+CERMAN_2025,88,-,nao,nao,sim,"Sifilis. ""Cicatriz sorologica"" e termo sorologico."
+CERMAN_2026,22,-,nao,nao,sim,"Diverticulite complicada. ""Curativo a vacuo"" e ""deiscencia"" em contexto de cirurgia abdominal."
+CERMAN_2026,29,-,nao,nao,sim,Trombose hemorroidaria. Gangrena de Fournier aparece so no distrator C.
+CERMAN_2026,31,-,nao,nao,sim,"Ulcera peptica perfurada. ""Deiscencia"" em distrator."
+CERMAN_2026,32,-,nao,nao,sim,"Trauma abdominal penetrante e sepse abdominal. ""Desbridamento"" e de cavidade; ""arma de fogo"" e mecanismo."
+CERMAN_2026,33,-,nao,nao,sim,"Obstrucao intestinal por aderencia. ""Cicatriz em FID"" e antecedente cirurgico."
+CERMAN_2026,34,queimaduras,sim,nao,sim,"Objeto central: conduta inicial em queimadura extensa com injuria inalatoria, carboxihemoglobina e reposicao volemica."
+CERMAN_2026,36,plastica,sim,nao,sim,"Objeto central: lesao por pressao sacral (estagio 2) com avaliacao, prevencao e desbridamento. ""Ulcera por pressao"" esta na lista do protocolo."
+CERMAN_2026,39,-,nao,nao,sim,"Cancer de esofago. ""Espinocelular"" e o tipo histologico."
+CERMAN_2026,51,-,nao,nao,sim,"Sifilis na gestacao. ""Cicatriz sorologica"" em distrator."
+CERMAN_2026,52,-,nao,nao,sim,Toxoplasmose gestacional. Sulfadiazina e apenas o farmaco citado.
+CERMAN_2026,62,-,nao,nao,sim,Toxoplasmose congenita. Sulfadiazina e apenas o farmaco citado.
+CERMAN_2026,64,-,nao,nao,sim,"Atualizacao vacinal. ""Cicatriz vacinal"" e achado de exame fisico."
+ENAMED_2024,21,-,nao,nao,sim,Etica: biopsia como ato privativo do medico. Cancer de pele aparece so no distrator.
+ENAMED_2024,30,-,nao,sim,sim,Tecnica de biopsia de lesao pigmentada suspeita de melanoma na mao. Competencia e diagnostica; o enxerto aparece so no distrator E.
+ENAMED_2024,33,plastica,sim,sim,sim,"Objeto central: as tres fases do processo de cicatrizacao. Base do reparo tegumentar, sem outro dominio a que pertenca mais centralmente. Limitrofe: uma leitura estrita da lista do protocolo (que cita ""feridas complexas"", nao biologia da cicatrizacao) excluiria."
+ENAMED_2025,4,-,nao,nao,sim,"Herpes-zoster em imunossuprimido. ""Pressao negativa"" e o quarto de isolamento."
+ENAMED_2025,14,-,nao,nao,sim,"Estenose de arteria renal. ""Cicatriz umbilical"" e referencia anatomica do sopro."
+ENAMED_2025,21,-,nao,sim,sim,"Lesao cutanea no dorso da mao cobrada como diagnostico diferencial e indicacao de exerese/linfonodo. Competencia dermato-oncologica, sem componente reconstrutivo."
+ENAMED_2025,22,-,nao,nao,sim,Carcinoma espinocelular de lingua: diagnostico e estadiamento. Oncologia de cabeca e pescoco.
+ENAMED_2025,24,queimaduras,sim,nao,sim,Objeto central: reanimacao hidrica em queimadura de 45% SCT (formula de Parkland).
+ENAMED_2025,32,-,nao,nao,sim,"Hiperplasia nodular focal hepatica. ""Cicatriz central"" e achado de imagem."
+ENAMED_2025,38,-,nao,nao,sim,"Sindrome de Ogilvie. ""Brida"" aparece como distrator."
+ENAMED_2025,67,-,nao,nao,sim,Anatomia dos niveis axilares em cirurgia de mama. Linfonodo sentinela e contexto oncologico.
+ENAMED_2025,81,-,nao,nao,sim,"Asma. ""Fumaca"" e fator desencadeante."
+ENAMED_2026,8,queimaduras,sim,sim,sim,Objeto central: manejo de queimadura quimica ocular e palpebral por alvejante. A definicao de queimaduras cobre lesao quimica e nao restringe o sitio. Limitrofe por ser conduta oftalmologica.
+ENAMED_2026,17,-,nao,nao,sim,"Violencia institucional contra idosos em ILPI. Lesao por pressao e um dos achados, nao a competencia avaliada (criterio 1.2)."
+ENAMED_2026,34,-,nao,nao,sim,"Hemostasia pre-hospitalar em ferimento por arma de fogo. ""Fogo"" e o mecanismo."
+ENAMED_2026,57,-,nao,nao,sim,"Distonia aguda por haloperidol. ""Contratura cervical"" e sinal clinico."
+ENAMED_2026,61,-,nao,nao,sim,"Sifilis na gestacao. ""Cicatriz sorologica"" em distrator."
+FAMERP_2025,58,-,nao,sim,sim,"Diagnostico de maus-tratos infantis. As lesoes tipo queimadura de cigarro sao sinal diagnostico, nao o objeto avaliado."
+FAMERP_2025,69,plastica,sim,sim,sim,"Objeto central: fasceite necrotizante perineal (Fournier) com desbridamento e curativo a vacuo. Enquadra em ""feridas complexas"". Limitrofe porque a competencia cobrada e microbiologica e de tempo cirurgico."
+FAMERP_2025,77,-,nao,nao,sim,Trauma cervical penetrante com lesao vascular. Tema vascular/trauma.
+FAMERP_2025,80,-,nao,nao,sim,"Cirurgia de controle de danos e coagulopatia do trauma. ""Fechamento primario"" da parede em distrator."
+FAMERP_2026,26,-,nao,nao,sim,"Acretismo/retencao placentaria. ""Cicatriz umbilical"" e referencia anatomica."
+FAMERP_2026,78,-,nao,nao,sim,Padrao dermatoscopico de crista paralela e melanoma acral. Competencia diagnostica dermatologica.
+FMRP_2024,22,-,nao,nao,sim,Sitio primario de tumor com paralisia facial: oncologia de cabeca e pescoco (parotida).
+FMRP_2024,25,queimaduras,sim,nao,sim,Objeto central: classificacao de profundidade de queimadura por escaldo.
+FMRP_2024,28,-,nao,nao,sim,Obstrucao por brida pos-apendicectomia.
+FMRP_2024,29,-,nao,sim,sim,Isquemia critica de membro com necrose de halux. Competencia e vascular (revascularizacao); desbridamento e pressao negativa aparecem como distrator.
+FMRP_2024,98,-,nao,nao,sim,"Hemorragia pos-parto. ""Cicatriz umbilical"" e referencia anatomica."
+FMRP_2025,43,-,nao,nao,sim,"Endometrite puerperal. ""Cicatriz umbilical"" e referencia anatomica."
+FMRP_2025,77,-,nao,nao,sim,"Asma. ""Fumaca"" e fator desencadeante."
+FMRP_2025,84,plastica,sim,nao,sim,"Objeto central: tratamento de lesao por pressao sacral grau 4 (18x12 cm) com desbridamento, pressao negativa, matriz dermica, enxerto de pele e rotacao de retalhos. Multiplos termos do protocolo."
+FMRP_2025,86,-,nao,sim,sim,"Melanoma: ampliacao de margens e linfadenectomia apos linfonodo sentinela positivo. Competencia oncologica, sem componente reconstrutivo."
+FMRP_2025,87,-,nao,nao,sim,"Escolha de incisao para laparotomia no trauma. ""Fogo"" e o mecanismo."
+FMRP_2025,88,-,nao,sim,sim,"Carcinoma basocelular de ponta nasal: diagnostico e margem de biopsia excisional. Sitio e classico da plastica, mas a competencia cobrada e diagnostica/oncologica."
+FMRP_2025,99,-,nao,sim,sim,Pseudo-obstrucao colonica em grande queimado. A queimadura e o cenario; a competencia avaliada e manejo de distensao colonica (criterio 1.2).
+FMRP_2026,5,-,nao,nao,sim,"Torcao intestinal em tomografia. ""Reconstrucao coronal"" e termo radiologico."
+FMRP_2026,9,ambos,sim,nao,sim,Objeto central: ulcera de Marjolin sobre cicatriz de queimadura profunda nao enxertada. E sequela tardia de lesao termica e malignizacao tegumentar.
+FMRP_2026,16,-,nao,nao,sim,Lesao de arteria femoral superficial. Tema vascular/trauma.
+FMRP_2026,18,plastica,sim,sim,sim,"Objeto central: conduta apos desbridamento inicial de Fournier, com fechamento por retalho musculocutaneo entre as opcoes. Enquadra em ""feridas complexas"". Limitrofe pelo mesmo motivo da FAMERP_2025 Q69."
+FMRP_2026,36,-,nao,nao,sim,"Sifilis latente. ""Cicatriz sorologica"" em distrator."
+FMRP_2026,50,-,nao,nao,sim,Evolucao normal da cicatriz vacinal de BCG.
+FMRP_2026,66,-,nao,nao,sim,Bexiga hiperativa. Toxina botulinica intravesical e opcao terapeutica urologica.
+FMRP_2026,77,-,nao,nao,sim,"Hemorragia pos-parto por laceracao de trajeto. ""Cicatriz umbilical"" e referencia anatomica."
+FMUSP_2024,29,plastica,sim,nao,sim,Objeto central: escolha reconstrutiva apos desbridamento (retalho cutaneo x enxerto de pele).
+FMUSP_2024,30,-,nao,nao,sim,"Trauma cervical por projetil. ""Fogo"" e o mecanismo."
+FMUSP_2024,45,plastica,sim,nao,sim,Objeto central: reconstrucao de regiao malar apos resseccao de carcinoma epidermoide (retalho local x retalho microcirurgico x Mohs com segunda intencao).
+FMUSP_2024,47,plastica,sim,sim,sim,"Bloqueio troncular digital para sutura de ferimento em quirodactilo. Competencia e de pratica da cirurgia da mao, dominio listado. Limitrofe por ser pergunta de farmacologia do anestesico local."
+FMUSP_2024,59,-,nao,nao,sim,"Hanseniase tuberculoide. ""Termica"" refere-se a sensibilidade."
+FMUSP_2024,60,-,nao,nao,sim,"Hanseniase: conduta com contactantes. ""Termica"" refere-se a sensibilidade."
+FMUSP_2024,109,-,nao,nao,sim,"Dor lombar na gestacao. ""Contratura muscular"" e achado de exame."
+FMUSP_2025,54,-,nao,nao,sim,"Obstrucao pos-operatoria. ""Reconstrucao de transito intestinal"" e o procedimento previo."
+FMUSP_2025,55,-,nao,nao,sim,Fatores prognosticos do melanoma no anatomopatologico. Competencia oncologica.
+FMUSP_2025,96,-,nao,nao,sim,"Endometrite/mastite puerperal. ""Cicatriz umbilical"" e referencia anatomica."
+FMUSP_2025,110,-,nao,nao,sim,"Onicomicose. ""Avulsao da unha"" aparece como distrator."
+FMUSP_2026,25,-,nao,nao,sim,Carcinoma espinocelular anal: diagnostico diferencial proctologico.
+FMUSP_2026,28,-,nao,nao,sim,"Complicacao de bypass gastrico. ""Deiscencia"" em distrator."
+FMUSP_2026,29,-,nao,nao,sim,"Complicacao de esofagocoloplastia. ""Deiscencia"" em distrator."
+FMUSP_2026,31,-,nao,sim,sim,"Melanoma: ampliacao de margens e linfonodo sentinela. Competencia oncologica, sem componente reconstrutivo."
+FMUSP_2026,38,plastica,sim,nao,sim,"Objeto central: ferimento descolante oculto (degloving) com resseccao de pele desvitalizada, curativo por pressao negativa e enxertia da pele emagrecida sobre leito cruento."
+FMUSP_2026,47,-,nao,nao,sim,"Ingestao de soda caustica como cenario; a competencia avaliada e etica e psiquiatrica (alta a pedido, suspeita de tentativa de suicidio). Criterio 1.2."
+HCPAUFRGS_2025,42,queimaduras,sim,nao,sim,Objeto central: prioridade no manejo inicial de queimadura de 30% SCQ com inalacao de fumaca.
+HCPAUFRGS_2025,52,-,nao,nao,sim,Fator de risco para melanoma. Competencia dermatologica/epidemiologica.
+HCPAUFRGS_2025,80,-,nao,nao,sim,"Dactilite e artrite psoriasica. ""Pododactilo"" e o sitio."
+HCPAUFRGS_2025,98,-,nao,sim,sim,Dermatoses ocupacionais: associacao lesao-agente. Queimadura quimica e um dos cinco itens; a competencia e classificacao de dermatose ocupacional.
+HCPAUFRGS_2026,10,-,nao,nao,sim,"Meningococcemia. ""Pressao negativa"" e isolamento respiratorio em distrator."
+HCPAUFRGS_2026,22,-,nao,nao,sim,Toxoplasmose. Sulfadiazina e apenas o farmaco citado.
+HCPAUFRGS_2026,23,-,nao,nao,sim,"Toxicidade do tabaco na gestacao. Carboxi-hemoglobina por tabagismo, nao por injuria inalatoria."
+HCPAUFRGS_2026,29,-,nao,nao,sim,"Hemorragia puerperal. ""Cicatriz umbilical"" e referencia anatomica."
+HCPAUFRGS_2026,88,-,nao,sim,sim,Epicondilite lateral. Tenossinovite de De Quervain e tunel do carpo sao distratores; a competencia e ortopedica do cotovelo.
+HCPAUFRGS_2026,98,-,nao,nao,sim,"Aborto legal em estupro de vulneravel. ""Cicatriz umbilical"" e referencia anatomica."
+PSUMG_2024,2,-,nao,nao,sim,"Raquitismo. ""Craniossinostose"" aparece como sinal em distrator."
+PSUMG_2024,60,-,nao,nao,sim,"Sindrome de lise tumoral. ""Contratura"" e o sinal de Trousseau."
+PSUMG_2024,73,-,nao,sim,sim,Lesao pigmentada plantar: indicacao de biopsia incisional/excisional. Competencia diagnostica oncologica.
+PSUMG_2025,10,-,nao,nao,sim,"Hipoparatireoidismo pos-tireoidectomia. ""Contratura carpal"" e o sinal de Trousseau."
+PSUMG_2025,23,-,nao,nao,sim,"Disseccao na colecistectomia. ""Pediculo biliar"" e referencia anatomica."
+PSUMG_2025,29,plastica,sim,sim,sim,"Objeto central: principios cirurgicos dos tumores de pele, com a margem confrontada a dificuldade de reconstrucao (alternativa A) e carcinoma sobre cicatriz de queimadura (alternativa D). Limitrofe porque parte das alternativas e puramente oncologica."
+PSUMG_2026,26,-,nao,nao,sim,"Choque septico pos-trauma. ""Fogo"" e o mecanismo."
+PSUMG_2026,51,-,nao,nao,sim,Cancer de colo uterino com preservacao de fertilidade.
+PSUMG_2026,58,-,nao,nao,sim,Toxoplasmose gestacional. Sulfadiazina e apenas o farmaco citado.
+SESGO_2024,10,-,nao,nao,sim,"Causas de trauma raquimedular. ""Arma de fogo"" e o mecanismo."
+SESGO_2024,12,plastica,sim,nao,sim,Objeto central: qualidade da cicatriz cirurgica e tecnica atraumatica. O proprio enunciado situa o tema na cirurgia plastica.
+SESGO_2024,30,-,nao,nao,sim,"Falso positivo do termo: ""enxerto renal"" e o orgao transplantado."
+SESGO_2024,54,-,nao,nao,sim,"Efetividade vacinal do BCG. ""Cicatriz"" e o marcador de vacinacao."
+SESGO_2024,76,-,nao,nao,sim,"Pre-eclampsia. ""Cicatriz umbilical"" e referencia anatomica."
+SESGO_2024,99,-,nao,nao,sim,"Fratura de Segond. ""Avulsao"" e o mecanismo da fratura."
+SESGO_2025,3,-,nao,nao,sim,Pseudoaneurisma de aorta pos-ferimento. Tema vascular.
+SESGO_2025,12,plastica,sim,nao,sim,Objeto central: forca tensil da cicatriz cutanea ao fim de um ano. Biologia do reparo tegumentar.
+SESGO_2025,13,queimaduras,sim,nao,sim,"Objeto central: queimadura solar, aplicabilidade da regra dos nove e criterio de encaminhamento."
+SESGO_2025,53,-,nao,sim,sim,"Carteira de Servicos da APS. ""Tratamento do grande queimado"" e uma das opcoes; a competencia avaliada e escopo da atencao primaria."
+SESGO_2025,60,-,nao,sim,sim,Lesao pigmentada: escolha da biopsia para diagnostico e prognostico. Competencia diagnostica oncologica.
+SESGO_2025,82,-,nao,nao,sim,"Ascite. ""Linfedema"" aparece como distrator."
+SESGO_2026,12,plastica,sim,nao,sim,"Objeto central: risco de infeccao por procedimento de cirurgia plastica (dermolipectomia, mamoplastia redutora, reconstrucao mamaria com retalhos, lipoaspiracao). Todas as opcoes sao do dominio."
+SESGO_2026,24,-,nao,nao,sim,"Hipogonadismo funcional. ""Ginecomastia"" e sinal clinico."
+SESGO_2026,79,-,nao,nao,sim,"Superposicao DPOC-fibrose. ""Monoxido de carbono"" e o teste de difusao."
+SESPE_2024,27,-,nao,nao,sim,"Falso positivo do termo: ""retalho de Graham"" e o epiploplastia da ulcera perfurada."
+SESPE_2024,42,-,nao,nao,sim,Gestacao em cicatriz de cesarea (istmocele). Tema obstetrico.
+SESPE_2024,48,-,nao,nao,sim,Toxoplasmose gestacional. Sulfadiazina e apenas o farmaco citado.
+SESPE_2024,74,-,nao,nao,sim,"Acantose nigricans e antropometria. ""Nevo"" aparece como distrator."
+SESPE_2024,79,-,nao,nao,sim,"Infeccoes congenitas. ""Escalpo redundante"" e sinal da sindrome congenita."
+SESPE_2025,28,-,nao,nao,sim,"Sindrome de dumping. ""Reconstrucao"" refere-se a Billroth/Y de Roux."
+SESPE_2025,61,-,nao,nao,sim,"Pneumonia complicada na infancia. ""Termica"" refere-se a curva febril."
+SESPE_2025,62,-,nao,nao,sim,"Sindrome hemolitico-uremica. ""Termica"" refere-se a curva febril."
+SESPE_2026,24,-,nao,nao,sim,Reconstrucao Billroth II x Y de Roux apos gastrectomia. Transito digestivo.
+SESPE_2026,31,-,nao,nao,sim,Carcinoma espinocelular de canal anal: quimiorradioterapia. Competencia oncologica proctologica.
+SESPE_2026,38,-,nao,nao,sim,"Classificacao de Siewert e via de ressecçao. ""Reconstrucao em Y-de-Roux"" e transito digestivo."
+SESPE_2026,40,-,nao,nao,sim,Obstrucao por brida. Falso positivo do termo.
+SESPE_2026,79,-,nao,nao,sim,Toxoplasmose congenita. Sulfadiazina e apenas o farmaco citado.
+SESRJ_2024,15,-,nao,nao,sim,Lesao iatrogenica do pediculo hepatico. Falso positivo do termo.
+SESRJ_2025,2,plastica,sim,sim,sim,"Sindrome do tunel do carpo: mecanismo fisiopatologico. Condicao nuclear da cirurgia da mao, mas a competencia cobrada e diagnostica/neuroanatomica."
+SESRJ_2025,53,-,nao,nao,sim,"Tabagismo. ""Fumaca do cigarro"" nao e injuria inalatoria por incendio."
+SESRJ_2026,14,queimaduras,sim,nao,sim,"Objeto central: via aerea no queimado com 25% SCQ, fuligem em orofaringe e rouquidao; indicacao de IOT precoce."
+SESSP_2024,21,queimaduras,sim,nao,sim,Objeto central: manejo de queimadura por piche nas maos e criterio de encaminhamento a servico especializado.
+SESSP_2024,27,-,nao,nao,sim,"Indicacoes da cirurgia de Hartmann. ""Arma de fogo"" e o mecanismo em um distrator."
+SESSP_2024,64,-,nao,nao,sim,Incontinencia urinaria de esforco. Toxina botulinica aparece como distrator.
+SESSP_2025,35,queimaduras,sim,nao,sim,"Objeto central: principios das lesoes termicas (debito urinario, regra da palma, bolhas, queimadura quimica, sindrome compartimental)."
+SESSP_2026,27,-,nao,nao,sim,"Hernia interna pos-bypass. ""Reconstrucao em Y de Roux"" e o transito."
+SESSP_2026,39,-,nao,nao,sim,Pneumotorax hipertensivo no politrauma. A exposicao ossea e detalhe do cenario; a competencia e a sequencia do ATLS.
+SESSP_2026,43,-,nao,nao,sim,Toxoplasmose congenita. Sulfadiazina e apenas o farmaco citado.
+SESSP_2026,93,-,nao,sim,sim,"Rastreamento em homem transgenero. ""Reconstrucao masculinizante do torax"" aparece como alternativa; a competencia e prevencao/rastreio."
+SURCE_2024,3,plastica,sim,nao,sim,Objeto central: prevencao de infeccao em abdominoplastia com dermolipectomia e correcao de diastase.
+SURCE_2024,7,-,nao,nao,sim,Obstrucao por brida pos-histerectomia. Falso positivo do termo.
+SURCE_2024,13,-,nao,sim,sim,"Abscesso perianal/pilonidal: indicacao de drenagem. ""Resseccao ampla com retalho"" e distrator."
+SURCE_2024,14,-,nao,nao,sim,"Colecistectomia dificil. ""Pediculo biliar"" e referencia anatomica."
+SURCE_2024,16,-,nao,nao,sim,"Tecnicas de reparo da hernia inguinal. ""Reconstrucao do assoalho"" e o conceito herniologico."
+SURCE_2024,79,-,nao,nao,sim,"ITU em paciente acamada em cuidados paliativos. A lesao por pressao e antecedente, nao o objeto avaliado."
+SURCE_2024,86,-,nao,nao,sim,"Hemorragia pos-parto e indice de choque. ""Cicatriz umbilical"" e referencia anatomica."
+SUSBA_2024,24,-,nao,nao,sim,Toxoplasmose na gestacao. Sulfadiazina e apenas o farmaco citado.
+SUSBA_2025,10,plastica,sim,nao,sim,Objeto central: fase de cicatrizacao de ferida cronica de perna com perda de cobertura cutanea ha 4 meses.
+SUSBA_2025,11,plastica,sim,nao,sim,Mesma vinheta: citocinas e fatores de crescimento aumentados na ferida cronica. Biologia do reparo tegumentar.
+SUSBA_2025,12,plastica,sim,nao,sim,Mesma vinheta: metaloproteinases e citocinas na ferida cronica. Biologia do reparo tegumentar.
+UNIFESP_2024,1,-,nao,nao,sim,"Aneurisma de aorta abdominal. ""Enxerto aorto-bifemoral"" e proteses vascular."
+UNIFESP_2024,4,queimaduras,sim,nao,sim,Objeto central: conduta inicial em queimadura termica de segundo grau extensa de membro superior.
+UNIFESP_2024,5,plastica,sim,nao,sim,Objeto central: orientacao da incisao fusiforme pelas linhas de Langer para resseccao e fechamento primario de carcinoma basocelular da fronte. Cancer de pele cobrado como planejamento cirurgico/reconstrutivo.
+UNIFESP_2024,11,-,nao,nao,sim,"Complicacao de bypass gastrico. ""Deiscencia do pouch"" e alternativa."
+UNIFESP_2024,18,-,nao,sim,sim,"Avulsao traumatica da raiz de C6: localizacao do deficit. Lesao de plexo e tema da microcirurgia reconstrutiva, mas a competencia cobrada e neuroanatomica."
+UNIFESP_2024,56,-,nao,nao,sim,"Anemia pos-parto. ""Cicatriz umbilical"" e referencia anatomica."
+UNIFESP_2024,85,-,nao,sim,sim,"Reconhecimento de abuso fisico infantil a partir do padrao da escaldadura. Caso mais limitrofe do lote: todas as alternativas sao morfologia da queimadura, mas a competencia avaliada e diagnostico de maus-tratos. Mesmo criterio aplicado a FAMERP_2025 Q58."
+UNIFESP_2024,96,-,nao,nao,sim,Investigacao de cicatriz renal por DMSA. Falso positivo do termo.
+UNIFESP_2024,97,-,nao,nao,sim,Toxoplasmose congenita. Sulfadiazina e apenas o farmaco citado.
+UNIFESP_2025,8,plastica,sim,nao,sim,"Objeto central: escolha da cobertura (enxerto parcial, total, retalho microcirurgico ou segunda intencao) em perda cutanea de antebraco apos desbridamento. Interconsulta a cirurgia plastica."
+UNIFESP_2025,15,-,nao,nao,sim,"Tumor vesical. ""Carcinoma espinocelular"" e alternativa de histologia."
+UNIFESP_2025,36,-,nao,sim,sim,Tromboembolismo pulmonar tres semanas apos cirurgia plastica. A cirurgia e fator de risco do cenario; a competencia avaliada e diagnostico e anticoagulacao do TEP.
+UNIFESP_2025,99,-,nao,nao,sim,Toxoplasmose congenita. Sulfadiazina e apenas o farmaco citado.
+UNIFESP_2026,6,-,nao,nao,sim,Carcinoma espinocelular de pulmao: estadiamento mediastinal.
+UNIFESP_2026,45,-,nao,sim,sim,Carcinoma escamoso de vulva: extensao da vulvectomia e linfonodo sentinela. Competencia oncologica ginecologica.
+UNIFESP_2026,50,-,nao,nao,sim,"Hemorragia pos-parto. ""Cicatriz umbilical"" e referencia anatomica."
+AMP_2025,3,queimaduras,sim,sim,nao,Ingestao de substancia caustica em pediatria: lesao quimica de esofago. Mesmo criterio aplicado a AMRIGS_2025 Q35. Limitrofe por ser lesao nao tegumentar.
+AMP_2025,92,-,nao,nao,sim,"Infeccao de ferida operatoria pos-apendicectomia. ""Fio absorvivel"" aparece em alternativa."
+AMP_2026,98,-,nao,nao,sim,Multimorbidade e prevencao quaternaria. As ulceras de pressao sao antecedente do cenario.
+AMRIGS_2024,8,-,nao,sim,sim,Aspectos nutricionais. O aporte calorico do grande queimado e um dos tres itens; a competencia e nutricao clinica.
+AMRIGS_2024,27,-,nao,nao,sim,"Classificacao do abdome agudo. ""Bridas intestinais"" em alternativa."
+AMRIGS_2024,46,-,nao,nao,sim,"Molusco contagioso. ""Pediculose"" e alternativa."
+AMRIGS_2025,13,-,nao,nao,sim,"Criterios de SIRS. ""Queimaduras extensas"" e exemplo de causa nao infecciosa."
+AMRIGS_2025,34,-,nao,nao,sim,"Esofago de Barrett. ""Estenose esofagica"" e complicacao da crioterapia."
+CEPSUFPA_2025,4,-,nao,nao,sim,"Investigacao de anemia. ""Contraturas"" e achado de exame fisico."
+CERMAN_2025,25,-,nao,nao,sim,"Abdome agudo obstrutivo. ""Sem cicatrizes"" e descricao do abdome."
+ENAMED_2025,8,-,nao,nao,sim,"Esofagite eosinofilica. ""Sem estenose esofagica"" e achado endoscopico."
+ENAMED_2025,92,-,nao,nao,sim,Classificacao de risco do pe diabetico. Nao ha ulcera nem cicatriz de ulcera no caso.
+ENAMED_2025,93,-,nao,nao,sim,"Projeto terapeutico singular de paciente acamada. ""Sem lesoes por pressao"" e achado negativo."
+FAMERP_2025,49,-,nao,nao,sim,"Urticaria cronica espontanea. ""Sem deixar cicatrizes"" caracteriza a lesao urticariforme."
+FAMERP_2025,64,-,nao,nao,sim,Osteogenese imperfeita. Colageno e o gene COL1A1.
+FAMERP_2025,66,-,nao,nao,sim,"Inguinodinia pos-herniorrafia. ""Ferida cicatrizada"" e achado de exame."
+FAMERP_2026,65,-,nao,nao,sim,Hemorragia digestiva alta e indices de risco. O ferimento cortocontuso de supercilio e detalhe do cenario.
+FAMERP_2026,67,-,nao,nao,sim,Tratamento do abdome agudo obstrutivo por bridas. Falso positivo do termo.
+FMRP_2024,23,plastica,sim,nao,sim,"Objeto central: principios de cicatrizacao da ferida cirurgica (tabagismo, forca tensil e tempo de retirada dos pontos, escolha do fio). Mesmo criterio de SESGO_2025 Q12."
+FMRP_2025,63,-,nao,nao,sim,"Penfigo foliaceo. ""Retalhos de bolhas rotas"" e descricao dermatologica."
+FMRP_2026,12,queimaduras,sim,nao,nao,Objeto central: reposicao volemica inicial do grande queimado (40% SCQ) segundo o ATLS.
+FMRP_2026,13,-,nao,nao,sim,"Seguimento de carcinoma medular de tireoide. ""Incisao bem cicatrizada"" e achado de exame."
+FMRP_2026,20,-,nao,nao,sim,"Doenca hemorroidaria. ""Pediculos"" sao os mamilos hemorroidarios."
+FMRP_2026,99,-,nao,sim,sim,"Osteoartrite das maos. Afeccao da mao de tratamento clinico/reumatologico, nao de cirurgia da mao."
+FMUSP_2025,53,-,nao,nao,sim,TCE leve no idoso: indicacao de tomografia. O ferimento cortocontuso ja foi suturado e nao e o objeto.
+FMUSP_2026,26,-,nao,nao,sim,"Pseudo-obstrucao colica pos-operatoria. ""Obstrucao por bridas"" e alternativa."
+HCPAUFRGS_2025,27,-,nao,nao,sim,"Dengue grave na gestacao. ""Expansores plasmaticos"" e alternativa."
+HCPAUFRGS_2026,47,-,nao,nao,sim,"Isquemia mesenterica aguda. ""Obstrucao por bridas"" e alternativa."
+PSUMG_2024,61,plastica,sim,nao,nao,Objeto central: fases do processo de cicatrizacao das feridas. Mesmo criterio de ENAMED_2024 Q33.
+PSUMG_2024,69,-,nao,nao,sim,"Hidratacao venosa pos-operatoria. ""Cicatrizacao das anastomoses"" aparece em alternativa."
+PSUMG_2026,34,-,nao,nao,sim,"Nutricao apos enterocolite necrosante. ""Cicatrizacao intestinal"" aparece em alternativa."
+SESGO_2024,11,plastica,sim,nao,nao,Objeto central: trauma nasal e achado que obriga intervencao imediata (hematoma septal). Dominio craniofacial.
+SESGO_2024,29,-,nao,nao,sim,Doenca de von Willebrand 2A. Colageno e sitio de ligacao do FvW.
+SESGO_2026,10,-,nao,nao,sim,"Abdome agudo hemorragico. ""Bridas"" em alternativa."
+SESGO_2026,13,plastica,sim,nao,nao,"Objeto central: cascata de reparo da ferida, predominio celular na fase proliferativa."
+SESGO_2026,14,plastica,sim,nao,nao,Objeto central: ulceras de pressao e suas regioes de acometimento.
+SESGO_2026,20,-,nao,nao,sim,"Ceratose seborreica: lesao epidermica benigna. ""Nevos melanociticos"" e alternativa."
+SESGO_2026,65,-,nao,nao,sim,Pediculose do couro cabeludo. Falso positivo do termo.
+SESGO_2026,66,-,nao,nao,sim,Pediculose do couro cabeludo. Falso positivo do termo.
+SESPE_2026,17,-,nao,nao,sim,"Ulcera gastrica por AINE e H. pylori. ""Cicatrizacao da ulcera"" aparece em alternativa."
+SESRJ_2026,13,-,nao,sim,nao,Escolha do fio de sutura para fechamento de aponeurose. Tecnica cirurgica geral; a lista do protocolo nao inclui fios de sutura. Divergencia explicita com o consenso.
+SESSP_2024,34,plastica,sim,sim,nao,"Objeto central: conduta e tecnica de sutura de ferimento cortocontuso da face, com encaminhamento ao cirurgiao plastico entre as opcoes. Limitrofe: fronteira com tecnica cirurgica geral."
+SESSP_2024,73,-,nao,nao,sim,"Marcadores ultrassonograficos do primeiro trimestre. ""Osso nasal"" e marcador fetal."
+SESSP_2025,21,plastica,sim,nao,nao,"Objeto central: ulceras de pressao (fisiopatologia, populacao de risco, extensao em profundidade, indicacao cirurgica)."
+SESSP_2025,27,plastica,sim,nao,nao,"Objeto central: sutura de ferimentos corto-contusos da face, tensao e cicatriz perpendicular."
+SUSBA_2025,7,-,nao,nao,sim,Osteoporose. Colageno aparece no marcador CTX.
+SUSBA_2025,16,-,nao,nao,sim,"Termorregulacao perioperatoria. ""Termica"" refere-se a manta termica, nao a lesao termica."
+SUSBA_2026,19,-,nao,nao,sim,"Sangramento uterino anormal. ""Fase proliferativa"" e a fase do endometrio."
+SUSBA_2026,20,-,nao,nao,sim,"Sangramento uterino anormal. ""Fase proliferativa"" e a fase do endometrio."
+SUSBA_2026,21,-,nao,nao,sim,"Sangramento uterino anormal. ""Fase proliferativa"" e a fase do endometrio."
+UNIFESP_2024,24,-,nao,nao,sim,"Eczema de contato fototoxico. ""Quirodactilos"" e a topografia."
+UNIFESP_2026,2,-,nao,nao,sim,"Persistencia do conduto onfalomesenterico. ""Cicatrizacao do coto umbilical"" e o antecedente."
+UNIFESP_2026,7,plastica,sim,sim,sim,"Fratura de orbita interna (blow-out) com enoftalmia. Dominio craniofacial. Limitrofe por ser pergunta diagnostica, nao reconstrutiva."
+UNIFESP_2026,59,-,nao,nao,sim,"Rastreio ultrassonografico do primeiro trimestre. ""Osso nasal presente"" e marcador fetal."
