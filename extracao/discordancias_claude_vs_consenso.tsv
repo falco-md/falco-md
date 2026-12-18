@@ -1,0 +1,23 @@
+tipo	prova	n_questao	dominio_consenso	dominio_claude	caso_limite_claude	cego	justificativa_claude
+so_consenso	AMRIGS_2026	91	cirurgia_plastica	-	sim	sim	Competencia avaliada e etica medica (promessa de resultado). A abdominoplastia e cenario incidental, exatamente o criterio 1.2 de exclusao.
+so_consenso	FMRP_2025	99	queimaduras	-	sim	sim	Pseudo-obstrucao colonica em grande queimado. A queimadura e o cenario; a competencia avaliada e manejo de distensao colonica (criterio 1.2).
+so_consenso	SES-GO_2025	53	queimaduras	-	sim	sim	Carteira de Servicos da APS. "Tratamento do grande queimado" e uma das opcoes; a competencia avaliada e escopo da atencao primaria.
+so_consenso	SES-RJ_2026	13	cirurgia_plastica	-	sim	nao	Escolha do fio de sutura para fechamento de aponeurose. Tecnica cirurgica geral; a lista do protocolo nao inclui fios de sutura. Divergencia explicita com o consenso.
+so_consenso	SURCE_2024	13	cirurgia_plastica	-	sim	sim	Abscesso perianal/pilonidal: indicacao de drenagem. "Resseccao ampla com retalho" e distrator.
+so_consenso	SURCE_2024	16	cirurgia_plastica	-	nao	sim	Tecnicas de reparo da hernia inguinal. "Reconstrucao do assoalho" e o conceito herniologico.
+so_consenso	UNIFESP_2024	85	queimaduras	-	sim	sim	Reconhecimento de abuso fisico infantil a partir do padrao da escaldadura. Caso mais limitrofe do lote: todas as alternativas sao morfologia da queimadura, mas a competencia avaliada e diagnostico de maus-tratos. Mesmo criterio aplicado a FAMERP_2025 Q58.
+so_consenso	UNIFESP_2025	36	cirurgia_plastica	-	sim	sim	Tromboembolismo pulmonar tres semanas apos cirurgia plastica. A cirurgia e fator de risco do cenario; a competencia avaliada e diagnostico e anticoagulacao do TEP.
+so_claude	AMP_2026	41	-	plastica	sim	sim	Diagnostico de tenossinovite de De Quervain: patologia de mao. Competencia e do dominio "cirurgia da mao", nao cenario incidental. Limitrofe por ser questao diagnostica e nao cirurgica.
+so_claude	AMRIGS_2025	35	-	queimaduras	sim	sim	Ingestao de soda caustica: lesao quimica, que a definicao operacional de queimaduras cobre sem restringir ao tegumento. Limitrofe por ser lesao esofagica, manejada por endoscopia/cirurgia do aparelho digestivo.
+so_claude	ENAMED_2024	33	-	plastica	sim	sim	Objeto central: as tres fases do processo de cicatrizacao. Base do reparo tegumentar, sem outro dominio a que pertenca mais centralmente. Limitrofe: uma leitura estrita da lista do protocolo (que cita "feridas complexas", nao biologia da cicatrizacao) excluiria.
+so_claude	FAMERP_2025	69	-	plastica	sim	sim	Objeto central: fasceite necrotizante perineal (Fournier) com desbridamento e curativo a vacuo. Enquadra em "feridas complexas". Limitrofe porque a competencia cobrada e microbiologica e de tempo cirurgico.
+so_claude	FMRP_2024	23	-	plastica	nao	sim	Objeto central: principios de cicatrizacao da ferida cirurgica (tabagismo, forca tensil e tempo de retirada dos pontos, escolha do fio). Mesmo criterio de SESGO_2025 Q12.
+so_claude	FMRP_2026	18	-	plastica	sim	sim	Objeto central: conduta apos desbridamento inicial de Fournier, com fechamento por retalho musculocutaneo entre as opcoes. Enquadra em "feridas complexas". Limitrofe pelo mesmo motivo da FAMERP_2025 Q69.
+so_claude	FMUSP_2024	47	-	plastica	sim	sim	Bloqueio troncular digital para sutura de ferimento em quirodactilo. Competencia e de pratica da cirurgia da mao, dominio listado. Limitrofe por ser pergunta de farmacologia do anestesico local.
+so_claude	PSUMG_2025	29	-	plastica	sim	sim	Objeto central: principios cirurgicos dos tumores de pele, com a margem confrontada a dificuldade de reconstrucao (alternativa A) e carcinoma sobre cicatriz de queimadura (alternativa D). Limitrofe porque parte das alternativas e puramente oncologica.
+so_claude	SESRJ_2025	2	-	plastica	sim	sim	Sindrome do tunel do carpo: mecanismo fisiopatologico. Condicao nuclear da cirurgia da mao, mas a competencia cobrada e diagnostica/neuroanatomica.
+so_claude	SUSBA_2025	10	-	plastica	nao	sim	Objeto central: fase de cicatrizacao de ferida cronica de perna com perda de cobertura cutanea ha 4 meses.
+so_claude	SUSBA_2025	11	-	plastica	nao	sim	Mesma vinheta: citocinas e fatores de crescimento aumentados na ferida cronica. Biologia do reparo tegumentar.
+so_claude	SUSBA_2025	12	-	plastica	nao	sim	Mesma vinheta: metaloproteinases e citocinas na ferida cronica. Biologia do reparo tegumentar.
+so_claude	UNIFESP_2026	7	-	plastica	sim	sim	Fratura de orbita interna (blow-out) com enoftalmia. Dominio craniofacial. Limitrofe por ser pergunta diagnostica, nao reconstrutiva.
+dominio	FMRP_2026	9	cirurgia_plastica	ambos	nao	sim	Objeto central: ulcera de Marjolin sobre cicatriz de queimadura profunda nao enxertada. E sequela tardia de lesao termica e malignizacao tegumentar.
